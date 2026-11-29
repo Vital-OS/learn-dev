@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-11-28T13:31:51+00:00",
+  "generated_at": "2026-11-29T13:44:10+00:00",
   "repo": "nimmsel23/learn-dev",
   "meta": {
    "name": "learn-dev",
    "description": "VOS Learn PWA",
    "html_url": "https://github.com/nimmsel23/learn-dev",
-   "pushed_at": "2026-11-28T10:48:00Z",
+   "pushed_at": "2026-11-28T13:31:57Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://nimmsel23.github.io/learn-dev/"
@@ -152,10 +152,6 @@
   ],
   "activity": [
    {
-    "day": "2026-11-08",
-    "n": 0
-   },
-   {
     "day": "2026-11-09",
     "n": 7
    },
@@ -234,17 +230,41 @@
    {
     "day": "2026-11-28",
     "n": 0
+   },
+   {
+    "day": "2026-11-29",
+    "n": 0
    }
   ],
   "workflows": [
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T12:00:06Z",
+    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46259977799",
+    "sha": "32f639c"
+   },
+   {
+    "name": "CI-Heilung (rote Läufe wiederholen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T07:11:45Z",
+    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46236867545",
+    "sha": "32f639c"
+   },
    {
     "name": "Auto-Merge (grüner Check Learn)",
     "branch": "master",
     "event": "workflow_run",
     "status": "completed",
     "conclusion": "skipped",
-    "created_at": "2026-11-28T10:48:40Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46136914761",
+    "created_at": "2026-11-28T18:26:24Z",
+    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46175863590",
     "sha": "32f639c"
    },
    {
@@ -268,26 +288,6 @@
     "sha": "fc2b3bf"
    },
    {
-    "name": "CI-Heilung (rote Läufe wiederholen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-28T10:16:23Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46134382919",
-    "sha": "32f639c"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-28T05:00:15Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46110081921",
-    "sha": "32f639c"
-   },
-   {
     "name": "Live Deploy (Learn master)",
     "branch": "master",
     "event": "workflow_dispatch",
@@ -296,19 +296,21 @@
     "created_at": "2026-11-24T09:41:06Z",
     "url": "https://github.com/nimmsel23/learn-dev/actions/runs/45367523499",
     "sha": "32f639c"
-   },
-   {
-    "name": "PR-AutoMerge (Dependabot -> dev)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-14T20:53:20Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/43639859227",
-    "sha": "44effb5"
    }
   ],
-  "issues": [],
+  "issues": [
+   {
+    "number": 15,
+    "title": "Dashboard-Lage: rot",
+    "created_at": "2026-11-28T13:31:56Z",
+    "updated_at": "2026-11-28T13:31:56Z",
+    "labels": [
+     "dashboard"
+    ],
+    "url": "https://github.com/nimmsel23/learn-dev/issues/15",
+    "author": "github-actions[bot]"
+   }
+  ],
   "pulls": [],
   "live_sites": [
    "https://learn-vos.web.app"
@@ -326,7 +328,7 @@
    {
     "level": "yellow",
     "key": "promote",
-    "text": "2 Commit(s) auf dev seit 6.8 Tagen nicht auf master promotet"
+    "text": "2 Commit(s) auf dev seit 7.8 Tagen nicht auf master promotet"
    }
   ],
   "ai": null,
