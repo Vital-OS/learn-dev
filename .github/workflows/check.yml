@@ -1,6 +1,7 @@
 # Quelle der App bleibt fitness-dev (Owner 2026-11-07).
-# Check für den Release-Pfad dev -> master (CTO 18.11.2026): wieder auf Push nach dev
-# und auf PRs, sonst hat der Promote keinen grünen Check. Zusätzlich workflow_dispatch.
+# Trunk-basiert (Entscheid 30.11.2026): Check auf Pull Requests gegen master und
+# auf Push nach master, damit auto-shell-pins einen grünen master-Commit findet.
+# Kein dev-Trigger mehr. Zusätzlich workflow_dispatch.
 # Build ohne Deploy und ohne Firebase-Secrets.
 #
 # Gleicher Aufbau wie preview-dev.yml (Meta-Repo vitalos liefert die Nachbar-Repos, dieses
@@ -17,9 +18,9 @@ on:
         required: false
         default: ''
   push:
-    branches: [dev]
+    branches: [master]
   pull_request:
-    branches: [master, dev]
+    branches: [master]
 concurrency:
   group: check-${{ github.ref }}
   cancel-in-progress: true
@@ -35,7 +36,7 @@ jobs:
       - name: Checkout vitalos (Meta-Repo, liefert Nachbar-Repos)
         uses: actions/checkout@v4
         with:
-          repository: nimmsel23/vitalos
+          repository: Vital-OS/vitalos
           ref: master
 
       - name: Private Skills submodule access

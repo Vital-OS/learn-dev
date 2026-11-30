@@ -1,15 +1,18 @@
 # FROZEN (Owner 2026-11-07): Pflege an der Quelle
 #   habits → journal-dev (apps/habits)
 #   learn  → fitness-dev
-# Dieses Repo ist kein aktives Dev-Ziel mehr. Push-CI aus; nur workflow_dispatch.
-# Preview-Deploy für Learn: dev-Push → 24h-Channel "dev", PR → eigener PR-Channel.
+# Dieses Repo ist kein aktives Dev-Ziel mehr. Preview: PR gegen master und manuell.
+# Push auf master steht im Trigger, der Job läuft dort nicht (Live-Deploy ist deploy-master.yml).
+# Preview-Deploy für Learn: PR gegen master → eigener PR-Channel.
+# Der feste Kanal "dev" entfällt (Entscheid 30.11.2026). Push auf master
+# deployt live über deploy-master.yml, nicht noch einmal in einen Preview-Kanal.
 #
 # Warum vitalos-Checkout: Die Vite-Configs aliassen Nachbar-Repos
 # (Cross-Repo-Imports) — ein nackter Checkout dieses Repos kann nie bauen
 # (deshalb waren die alten Workflows in workflows.disabled/). Das Meta-Repo
 # vitalos liefert per Submodules alle Nachbarn, danach wird DIESES Submodule
 # auf den gerade gepushten Commit gesetzt und nur dieser Workspace gebaut.
-# Telegram-Link kommt wie bei der lokalen Pipeline (scripts/deploy-preview.mjs).
+# Status steht im Living Dev Dashboard, nicht in Telegram.
 
 name: Preview (Learn dev)
 
@@ -17,11 +20,16 @@ on:
   workflow_dispatch:
     inputs:
       reason:
-        description: 'Nur manuell — Repo ist eingefroren'
+        description: 'Optionaler Grund'
         required: false
-        default: 'frozen'
+        default: ''
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
 jobs:
   preview:
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -31,7 +39,7 @@ jobs:
       - name: Checkout vitalos (Meta-Repo, liefert Nachbar-Repos)
         uses: actions/checkout@v4
         with:
-          repository: nimmsel23/vitalos
+          repository: Vital-OS/vitalos
           ref: master
 
       - name: Private Skills submodule access
@@ -87,19 +95,5 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_FITNESS_AOS || secrets.FIREBASE_SERVICE_ACCOUNT }}
           projectId: fitness-aos
           entryPoint: learn-app
-          channelId: ${{ github.event_name != 'pull_request' && 'dev' || '' }}
+          channelId: ${{ github.event_name == 'workflow_dispatch' && 'manual' || '' }}
           expires: 24h
-
-      - name: Telegram-Link senden
-        if: success()
-        uses: appleboy/telegram-action@master
-        with:
-          to: ${{ secrets.TELEGRAM_TO }}
-          token: ${{ secrets.TELEGRAM_TOKEN }}
-          message: |
-            🚀 Preview für Learn (${{ github.event_name == 'pull_request' && format('PR #{0}', github.event.pull_request.number) || 'dev' }}) gebaut!
-
-            🔗 ${{ steps.firebase_deploy.outputs.details_url }}
-            ⏱️ Gültig 24h.
-
-            Commit: ${{ github.event.pull_request.title || github.event.head_commit.message }}
