@@ -1,15 +1,15 @@
 {
  "evidence": {
-  "generated_at": "2026-11-29T13:44:10+00:00",
-  "repo": "nimmsel23/learn-dev",
+  "generated_at": "2026-11-30T16:08:25+00:00",
+  "repo": "Vital-OS/learn-dev",
   "meta": {
    "name": "learn-dev",
    "description": "VOS Learn PWA",
-   "html_url": "https://github.com/nimmsel23/learn-dev",
-   "pushed_at": "2026-11-28T13:31:57Z",
+   "html_url": "https://github.com/Vital-OS/learn-dev",
+   "pushed_at": "2026-11-29T14:09:42Z",
    "default_branch": "master",
    "visibility": "public",
-   "pages_url": "https://nimmsel23.github.io/learn-dev/"
+   "pages_url": "https://vital-os.github.io/learn-dev/"
   },
   "package": {
    "name": "@vos/learn",
@@ -152,10 +152,6 @@
   ],
   "activity": [
    {
-    "day": "2026-11-09",
-    "n": 7
-   },
-   {
     "day": "2026-11-10",
     "n": 0
    },
@@ -234,27 +230,31 @@
    {
     "day": "2026-11-29",
     "n": 0
+   },
+   {
+    "day": "2026-11-30",
+    "n": 0
    }
   ],
   "workflows": [
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-29T12:00:06Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46259977799",
-    "sha": "32f639c"
-   },
    {
     "name": "CI-Heilung (rote Läufe wiederholen)",
     "branch": "master",
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-11-29T07:11:45Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46236867545",
+    "created_at": "2026-11-30T16:06:18Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46457970539",
+    "sha": "32f639c"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "master",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T11:48:01Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46412610712",
     "sha": "32f639c"
    },
    {
@@ -263,9 +263,29 @@
     "event": "workflow_run",
     "status": "completed",
     "conclusion": "skipped",
-    "created_at": "2026-11-28T18:26:24Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46175863590",
+    "created_at": "2026-11-29T14:10:45Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46271382486",
     "sha": "32f639c"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "migration/vitalos-org-engine-cutover",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-11-29T14:09:47Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46271291049",
+    "sha": "ae91467"
+   },
+   {
+    "name": "Check (Learn)",
+    "branch": "migration/vitalos-org-engine-cutover",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T14:09:47Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46271290984",
+    "sha": "ae91467"
    },
    {
     "name": "Check (Learn)",
@@ -274,7 +294,7 @@
     "status": "completed",
     "conclusion": "failure",
     "created_at": "2026-11-28T10:48:02Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46136866903",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46136866903",
     "sha": "fc2b3bf"
    },
    {
@@ -284,7 +304,7 @@
     "status": "completed",
     "conclusion": "success",
     "created_at": "2026-11-28T10:48:02Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46136866887",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46136866887",
     "sha": "fc2b3bf"
    },
    {
@@ -294,7 +314,7 @@
     "status": "completed",
     "conclusion": "success",
     "created_at": "2026-11-24T09:41:06Z",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/45367523499",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/45367523499",
     "sha": "32f639c"
    }
   ],
@@ -307,11 +327,24 @@
     "labels": [
      "dashboard"
     ],
-    "url": "https://github.com/nimmsel23/learn-dev/issues/15",
+    "url": "https://github.com/Vital-OS/learn-dev/issues/15",
     "author": "github-actions[bot]"
    }
   ],
-  "pulls": [],
+  "pulls": [
+   {
+    "number": 16,
+    "title": "Cutover: dashboard engine in vitalos-org",
+    "created_at": "2026-11-29T14:09:44Z",
+    "updated_at": "2026-11-29T14:09:44Z",
+    "labels": [],
+    "url": "https://github.com/Vital-OS/learn-dev/pull/16",
+    "author": "nimmsel23",
+    "head": "migration/vitalos-org-engine-cutover",
+    "base": "master",
+    "draft": true
+   }
+  ],
   "live_sites": [
    "https://learn-vos.web.app"
   ]
@@ -323,12 +356,12 @@
     "level": "red",
     "key": "ci:Check (Learn):dev",
     "text": "„Check (Learn)“ auf dev ist rot (failure, fc2b3bf)",
-    "url": "https://github.com/nimmsel23/learn-dev/actions/runs/46136866903"
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46136866903"
    },
    {
     "level": "yellow",
     "key": "promote",
-    "text": "2 Commit(s) auf dev seit 7.8 Tagen nicht auf master promotet"
+    "text": "2 Commit(s) auf dev seit 8.9 Tagen nicht auf master promotet"
    }
   ],
   "ai": null,
