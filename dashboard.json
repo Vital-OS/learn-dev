@@ -1,12 +1,12 @@
 {
  "evidence": {
-  "generated_at": "2026-11-30T16:08:25+00:00",
+  "generated_at": "2026-12-01T02:14:43+00:00",
   "repo": "Vital-OS/learn-dev",
   "meta": {
    "name": "learn-dev",
    "description": "VOS Learn PWA",
    "html_url": "https://github.com/Vital-OS/learn-dev",
-   "pushed_at": "2026-11-29T14:09:42Z",
+   "pushed_at": "2026-12-01T02:14:23Z",
    "default_branch": "master",
    "visibility": "public",
    "pages_url": "https://vital-os.github.io/learn-dev/"
@@ -18,17 +18,23 @@
   "branches": {
    "main": "master",
    "has_dev": true,
-   "dev_behind": 0,
+   "dev_behind": 1,
    "dev_ahead": 2,
    "oldest_unpromoted": "2026-11-21T19:31:17+01:00",
    "dev_head": "fc2b3bf1 2026-11-28T11:47:35+01:00",
-   "master_head": "32f639c9 2026-11-24T10:39:34+01:00"
+   "master_head": "4fbdcb19 2026-12-01T02:14:21Z"
   },
   "work": {
    "branch": "master",
-   "sha": "32f639c9d1952b89cd6f7069fa1fadbb3e75bb08"
+   "sha": "4fbdcb193c3e065e149fece2eef7ed5e95f598bc"
   },
   "commits": [
+   {
+    "sha": "4fbdcb19",
+    "date": "2026-12-01T02:14:21Z",
+    "author": "nimmsel23",
+    "subject": "ci: trunk-basiert auf master (#17)"
+   },
    {
     "sha": "32f639c9",
     "date": "2026-11-24T10:39:34+01:00",
@@ -142,19 +148,9 @@
     "date": "2026-11-14T23:21:01+01:00",
     "author": "Alpha",
     "subject": "ci: Submodule ohne --recursive (private aos-* in journal-app brachen den Live-Deploy)"
-   },
-   {
-    "sha": "55945452",
-    "date": "2026-11-14T23:12:51+01:00",
-    "author": "Alpha",
-    "subject": "merge(master): master → dev (vos-release)"
    }
   ],
   "activity": [
-   {
-    "day": "2026-11-10",
-    "n": 0
-   },
    {
     "day": "2026-11-11",
     "n": 1
@@ -234,9 +230,93 @@
    {
     "day": "2026-11-30",
     "n": 0
+   },
+   {
+    "day": "2026-12-01",
+    "n": 1
    }
   ],
   "workflows": [
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "master",
+    "event": "check_run",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-12-01T02:14:31Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46559555054",
+    "sha": "4fbdcb1"
+   },
+   {
+    "name": "Org-Bot (PR anlegen & mergen)",
+    "branch": "codex/trunk-based",
+    "event": "pull_request_target",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-01T02:14:29Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46559551379",
+    "sha": "c563ef0"
+   },
+   {
+    "name": "Preview (Learn dev)",
+    "branch": "master",
+    "event": "push",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-12-01T02:14:25Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46559544379",
+    "sha": "4fbdcb1"
+   },
+   {
+    "name": "Check (Learn)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-01T02:14:25Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46559544353",
+    "sha": "4fbdcb1"
+   },
+   {
+    "name": "Live Deploy (Learn master)",
+    "branch": "master",
+    "event": "push",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_at": "2026-12-01T02:14:25Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46559544349",
+    "sha": "4fbdcb1"
+   },
+   {
+    "name": "Auto-Merge (grüner Check Learn)",
+    "branch": "master",
+    "event": "workflow_run",
+    "status": "completed",
+    "conclusion": "skipped",
+    "created_at": "2026-11-30T21:47:56Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46520487154",
+    "sha": "32f639c"
+   },
+   {
+    "name": "Preview (Learn dev)",
+    "branch": "codex/trunk-based",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:46:57Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46520317269",
+    "sha": "c563ef0"
+   },
+   {
+    "name": "Check (Learn)",
+    "branch": "codex/trunk-based",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T21:46:57Z",
+    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46520317265",
+    "sha": "c563ef0"
+   },
    {
     "name": "CI-Heilung (rote Läufe wiederholen)",
     "branch": "master",
@@ -245,26 +325,6 @@
     "conclusion": "success",
     "created_at": "2026-11-30T16:06:18Z",
     "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46457970539",
-    "sha": "32f639c"
-   },
-   {
-    "name": "Org-Bot (PR anlegen & mergen)",
-    "branch": "master",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-30T11:48:01Z",
-    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46412610712",
-    "sha": "32f639c"
-   },
-   {
-    "name": "Auto-Merge (grüner Check Learn)",
-    "branch": "master",
-    "event": "workflow_run",
-    "status": "completed",
-    "conclusion": "skipped",
-    "created_at": "2026-11-29T14:10:45Z",
-    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46271382486",
     "sha": "32f639c"
    },
    {
@@ -306,16 +366,6 @@
     "created_at": "2026-11-28T10:48:02Z",
     "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46136866887",
     "sha": "fc2b3bf"
-   },
-   {
-    "name": "Live Deploy (Learn master)",
-    "branch": "master",
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-24T09:41:06Z",
-    "url": "https://github.com/Vital-OS/learn-dev/actions/runs/45367523499",
-    "sha": "32f639c"
    }
   ],
   "issues": [
@@ -323,7 +373,7 @@
     "number": 15,
     "title": "Dashboard-Lage: rot",
     "created_at": "2026-11-28T13:31:56Z",
-    "updated_at": "2026-11-28T13:31:56Z",
+    "updated_at": "2026-11-30T16:08:31Z",
     "labels": [
      "dashboard"
     ],
@@ -359,9 +409,9 @@
     "url": "https://github.com/Vital-OS/learn-dev/actions/runs/46136866903"
    },
    {
-    "level": "yellow",
-    "key": "promote",
-    "text": "2 Commit(s) auf dev seit 8.9 Tagen nicht auf master promotet"
+    "level": "red",
+    "key": "diverged",
+    "text": "dev und master sind auseinandergelaufen (2 vor, 1 hinter) — Auto-Promote kann nicht vorspulen"
    }
   ],
   "ai": null,
