@@ -22,7 +22,7 @@ jobs:
     - name: Checkout vitalos (Meta-Repo, liefert Nachbar-Repos)
       uses: actions/checkout@v4
       with:
-        repository: nimmsel23/vitalos
+        repository: Vital-OS/vitalos
         ref: master
     - name: Private Skills submodule access
       uses: ./.github/actions/skills-submodule-auth
