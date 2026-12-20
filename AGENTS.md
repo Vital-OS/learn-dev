@@ -15,7 +15,7 @@ Stand 2026-11-30. Ausführlich: `~/vitalos/docs/DEPLOYMENT.md`. Entscheid: `nimm
 |---|---|---|
 | `codex/` `vibe/` `claude/` `research/` `orch/` | Agenten-Arbeit, PR direkt gegen `master` | ja |
 | `master` | **Standalone-Prod** (eigene Hosting-Site (siehe `firebase.json`/`.firebaserc`)); Check auf PR und Push, Live-Deploy nur per CI (`Live Deploy (Learn master)`) | nein, lokal nicht nötig |
-| `dev` | liegt noch, wird nicht gelöscht und nicht neu angelegt; kein Trigger mehr | nicht benutzen |
+| `dev` | Entfällt (2026-12-20 gelöscht, trunk-basiert vos#187). Nicht neu anlegen. | — |
 | `vitalos` | **Legacy** (darf remote noch existieren) — kein Pin-Ziel mehr | nicht für Shell nutzen |
 
 - Release: PR gegen `master`. Nach grünem Check mergt der Org-Bot und der Live-Deploy startet. Kein Promote `dev → master` mehr (`automerge.yml` ist stillgelegt).
